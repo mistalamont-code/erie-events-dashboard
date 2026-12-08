@@ -1,312 +1,13 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T19:10:35.109Z",
-    "totalEvents": 228,
+    "lastUpdated": "2026-12-08T00:27:36.809Z",
+    "totalEvents": 219,
     "sources": [
       "ErieReader",
       "FlagshipCity"
     ]
   },
   "events": [
-    {
-      "id": "ErieReader-2026-12-06-holidays-with-horses-open-house",
-      "name": "Holidays With Horses Open House",
-      "date": "2026-12-06",
-      "time": "1:00 PM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-sunday-indoor-live-music",
-      "name": "Sunday Indoor Live Music",
-      "date": "2026-12-06",
-      "time": "1:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-santa-trains",
-      "name": "Santa Trains",
-      "date": "2026-12-06",
-      "time": "1:00 PM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-highland-cow-experience",
-      "name": "Highland Cow Experience",
-      "date": "2026-12-06",
-      "time": "12:00 PM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.297Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-36th-annual-christmas-memories-",
-      "name": "36th Annual \"Christmas Memories\"",
-      "date": "2026-12-06",
-      "time": "2:30 PM",
-      "venue": "Arts12/6/2026 at 2:30 PMThe Station Dinner Theatre",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-it-s-beginning-to-look-a-lot-like-christ",
-      "name": "It's Beginning to Look a Lot Like Christmas",
-      "date": "2026-12-06",
-      "time": "3:00 PM",
-      "venue": "tmasMusic12/6/2026 at 3 PMLouis C. Cole Auditorium",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-concert-choir",
-      "name": "Concert Choir",
-      "date": "2026-12-06",
-      "time": "3:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-come-home-for-the-holidays",
-      "name": "Come Home for the Holidays",
-      "date": "2026-12-06",
-      "time": "3:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-free-concert-edinboro",
-      "name": "Free Concert Edinboro",
-      "date": "2026-12-06",
-      "time": "3:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-holiday-concert-celebration",
-      "name": "Holiday Concert Celebration",
-      "date": "2026-12-06",
-      "time": "4:30 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.298Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-mcdowell-holiday-light-show",
-      "name": "McDowell Holiday Light Show",
-      "date": "2026-12-06",
-      "time": "5:00 PM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.299Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-asbury-woods-winter-wonderland",
-      "name": "Asbury Woods Winter Wonderland",
-      "date": "2026-12-06",
-      "time": "5:30 PM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.299Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-goode-ready-for-the-holidays",
-      "name": "Goode & Ready for the Holidays",
-      "date": "2026-12-06",
-      "time": "7:30 PM",
-      "venue": "he HolidaysPerforming Arts12/6/2026 at 7:30 PMPACA",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.299Z"
-    },
-    {
-      "id": "ErieReader-2026-12-06-presque-isle-lights",
-      "name": "Presque Isle Lights",
-      "date": "2026-12-06",
-      "time": "TBD",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.297Z"
-    },
-    {
-      "id": "ErieReader-2026-12-07-mix-n-mingle-event-at-chico-s",
-      "name": "Mix 'n' Mingle Event At Chico's",
-      "date": "2026-12-07",
-      "time": "2:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:12.593Z"
-    },
-    {
-      "id": "ErieReader-2026-12-07-birds-brews-trivia-night",
-      "name": "Birds & Brews Trivia Night",
-      "date": "2026-12-07",
-      "time": "5:00 PM",
-      "venue": "& Causes12/7/2026 from 5 PM to 8 PMVoodoo Brewery",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:12.593Z"
-    },
-    {
-      "id": "ErieReader-2026-12-07-intro-to-bookmaking",
-      "name": "Intro to BOOKMAKING",
-      "date": "2026-12-07",
-      "time": "5:30 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:12.593Z"
-    },
-    {
-      "id": "ErieReader-2026-12-07-teen-mythology-guild-west-african-folklo",
-      "name": "Teen Mythology Guild: West African Folklore",
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
-    },
-    {
-      "id": "ErieReader-2026-12-07-monday-makers-hot-cocoa-mugs",
-      "name": "Monday Makers: Hot Cocoa Mugs",
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
-    },
-    {
-      "id": "FlagshipCity-2026-12-07-downtown-erie-events",
-      "name": "DOWNTOWN ERIE EVENTS",
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "venue": "Flagship City Food Hall",
-      "category": "Community",
-      "source": "FlagshipCity",
-      "url": "https://www.flagshipcitydistrict.com/home",
-      "description": "Visit Flagship City District in Downtown Erie! Enjoy a meal from the Food Hall, explore one-of-a-kind shops, and make new memories our vibrant neighborhood!",
-      "lastScraped": "2026-12-06T19:08:39.882Z",
-      "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/t/64b170d5a63c71647bd4a697/1689350357853/downtownerie_06302023-7.jpg?format=1500w"
-    },
-    {
-      "id": "FlagshipCity-2026-12-07-dj-music-night",
-      "name": "DJ Music Night",
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "venue": "Flagship City Food Hall",
-      "category": "Community",
-      "source": "FlagshipCity",
-      "url": "https://www.flagshipcitydistrict.com/events/dj-music-night-dec-7",
-      "description": "Come to the Food Hall each Monday evening for a DJ set by DJ Baby Luther playing all of your favorite hits from R&amp;B, soul, funk, disco, classic hip-hop, 70's, 80's, and 90's.",
-      "lastScraped": "2026-12-06T19:08:39.883Z",
-      "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ce9a9fd5e3954b30d9b01/1796008398014/DJ+MUSIC.png?format=1500w"
-    },
-    {
-      "id": "ErieReader-2026-12-07-mrs-doubtfire",
-      "name": "Mrs. Doubtfire",
-      "date": "2026-12-07",
-      "time": "7:30 PM",
-      "venue": "Warner Theatre",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
-    },
-    {
-      "id": "ErieReader-2026-12-07-intro-to-word-part-1",
-      "name": "Intro To Word Part 1",
-      "date": "2026-12-07",
-      "time": "9:30 AM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:10.299Z"
-    },
     {
       "id": "ErieReader-2026-12-08-mix-n-mingle-event-at-chico-s",
       "name": "Mix 'n' Mingle Event At Chico's",
@@ -318,7 +19,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
+      "lastScraped": "2026-12-08T00:26:07.764Z"
     },
     {
       "id": "ErieReader-2026-12-08-early-reader-book-club-afterschool-sessi",
@@ -331,7 +32,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
+      "lastScraped": "2026-12-08T00:26:07.764Z"
     },
     {
       "id": "ErieReader-2026-12-08-asbury-woods-woodland-wreath-workshop",
@@ -344,7 +45,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
+      "lastScraped": "2026-12-08T00:26:07.764Z"
     },
     {
       "id": "ErieReader-2026-12-08-live-wreath-decorating-workshop",
@@ -357,7 +58,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
+      "lastScraped": "2026-12-08T00:26:07.764Z"
     },
     {
       "id": "ErieReader-2026-12-08-victorian-holiday-dinner-in-the-mansion",
@@ -370,7 +71,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
+      "lastScraped": "2026-12-08T00:26:07.764Z"
     },
     {
       "id": "FlagshipCity-2026-12-08-karaoke-the-food-hall",
@@ -382,7 +83,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/karaoke-at-the-food-hall-dec-8",
       "description": "Join us for karaoke night at the Food Hall with Preach Freedom. Enjoy Happy Hour at IPPA, great food, and a high-energy night of music and fun in Downtown Erie.",
-      "lastScraped": "2026-12-06T19:08:39.883Z",
+      "lastScraped": "2026-12-08T00:25:35.143Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ce8bfa039a8025252cee6/1796008239881/KARAOKE+%281%29.png?format=1500w"
     },
     {
@@ -396,7 +97,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.594Z"
+      "lastScraped": "2026-12-08T00:26:07.764Z"
     },
     {
       "id": "ErieReader-2026-12-08-miac-live-david-archuleta-holiday-show",
@@ -409,7 +110,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.595Z"
+      "lastScraped": "2026-12-08T00:26:07.765Z"
     },
     {
       "id": "ErieReader-2026-12-09-mix-n-mingle-event-at-chico-s",
@@ -422,7 +123,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.595Z"
+      "lastScraped": "2026-12-08T00:26:07.765Z"
     },
     {
       "id": "ErieReader-2026-12-09-4th-annual-holiday-shoppe-gift-fest",
@@ -435,7 +136,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.857Z"
+      "lastScraped": "2026-12-08T00:26:07.765Z"
     },
     {
       "id": "ErieReader-2026-12-09-film-10-20-film-screening-how-the-grinch",
@@ -448,7 +149,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.857Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "FlagshipCity-2026-12-09-acoustic-night",
@@ -460,7 +161,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/acoustic-night",
       "description": "Mikey Williams is playing an acoustic set under the holiday lights in the bar at the Food Hall. Come by with the family for a relaxing and fun evening of acoustic covers.",
-      "lastScraped": "2026-12-06T19:08:39.883Z",
+      "lastScraped": "2026-12-08T00:25:35.143Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ceb401664a142bf76096a/1796008894868/925059547_1162685909471835_2720790304010179323_n.jpg?format=1500w"
     },
     {
@@ -474,7 +175,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "ErieReader-2026-12-09-wednesday-night-trivia-with-josh-and-pat",
@@ -487,7 +188,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:12.595Z"
+      "lastScraped": "2026-12-08T00:26:07.765Z"
     },
     {
       "id": "ErieReader-2026-12-10-mix-n-mingle-event-at-chico-s",
@@ -500,7 +201,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "ErieReader-2026-12-10-neighborhood-holiday-open-house",
@@ -513,20 +214,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
-    },
-    {
-      "id": "ErieReader-2026-12-10-tailgating-for-tots-eat-heat-challenge-g",
-      "name": "Tailgating For Tots: Eat Heat Challenge & Giveaways!",
-      "date": "2026-12-10",
-      "time": "5:00 PM",
-      "venue": "Erie, PA",
-      "category": "Festival",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "ErieReader-2026-12-10-benevolent-beers-united-way-of-erie-coun",
@@ -539,7 +227,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
+    },
+    {
+      "id": "ErieReader-2026-12-10-tailgating-for-tots-eat-heat-challenge-g",
+      "name": "Tailgating For Tots: Eat Heat Challenge & Giveaways!",
+      "date": "2026-12-10",
+      "time": "5:00 PM",
+      "venue": "Erie, PA",
+      "category": "Festival",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "ErieReader-2026-12-10-asbury-woods-winter-wonderland",
@@ -552,20 +253,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
-    },
-    {
-      "id": "ErieReader-2026-12-10-teen-cross-stitch-bookmark",
-      "name": "Teen: Cross Stitch Bookmark",
-      "date": "2026-12-10",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "ErieReader-2026-12-10-early-reader-book-club",
@@ -578,7 +266,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.858Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
     },
     {
       "id": "ErieReader-2026-12-10-play-singo-the-monk",
@@ -591,7 +279,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.859Z"
+      "lastScraped": "2026-12-08T00:26:10.246Z"
+    },
+    {
+      "id": "ErieReader-2026-12-10-teen-cross-stitch-bookmark",
+      "name": "Teen: Cross Stitch Bookmark",
+      "date": "2026-12-10",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:10.247Z"
     },
     {
       "id": "ErieReader-2026-12-10-compton-s-table-queer-open-mic",
@@ -604,7 +305,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.859Z"
+      "lastScraped": "2026-12-08T00:26:10.247Z"
     },
     {
       "id": "ErieReader-2026-12-10-thursday-night-trivia-with-adam",
@@ -617,7 +318,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.859Z"
+      "lastScraped": "2026-12-08T00:26:10.247Z"
     },
     {
       "id": "ErieReader-2026-12-10-actor-comedian-rondell-sheridan-at-kella",
@@ -630,7 +331,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.859Z"
+      "lastScraped": "2026-12-08T00:26:10.247Z"
     },
     {
       "id": "ErieReader-2026-12-11-virtual-turtles-of-presque-isle",
@@ -643,7 +344,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.706Z"
     },
     {
       "id": "ErieReader-2026-12-11-adaptive-art-free-visual-arts-class-for-",
@@ -656,7 +357,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:14.859Z"
+      "lastScraped": "2026-12-08T00:26:10.247Z"
     },
     {
       "id": "ErieReader-2026-12-11-mix-n-mingle-event-at-chico-s",
@@ -669,7 +370,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.093Z"
+      "lastScraped": "2026-12-08T00:26:10.247Z"
     },
     {
       "id": "ErieReader-2026-12-11-cricut-paper-snowflakes",
@@ -682,7 +383,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-peppermint-pop-up-bar",
@@ -695,7 +396,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-santa-s-castle",
@@ -708,7 +409,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-salamander-salon",
@@ -721,7 +422,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-opening-reception-the-audacity-of-the-mu",
@@ -734,7 +435,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-1020-s-annual-holiday-bazaar-2-day-marke",
@@ -747,7 +448,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-asbury-woods-winter-wonderland",
@@ -760,7 +461,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-friday-night-indoor-concerts-at-arundel",
@@ -773,7 +474,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.094Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-live-music-the-monk-featuring-the-riffri",
@@ -786,7 +487,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.095Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "ErieReader-2026-12-11-live-music-at-bigbar",
@@ -799,7 +500,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.095Z"
+      "lastScraped": "2026-12-08T00:26:12.707Z"
     },
     {
       "id": "FlagshipCity-2026-12-11-gallery-night",
@@ -811,7 +512,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/gallery-night-4",
       "description": "Make the Food Hall a stop on your Gallery Night route.",
-      "lastScraped": "2026-12-06T19:08:39.883Z",
+      "lastScraped": "2026-12-08T00:25:35.144Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0cebc5b03153173b6bf910/1796009048932/926567197_4573586459567624_2803787790477731466_n.jpg?format=1500w"
     },
     {
@@ -825,7 +526,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.095Z"
+      "lastScraped": "2026-12-08T00:26:12.708Z"
     },
     {
       "id": "ErieReader-2026-12-11-live-music-at-altered-state-distillery",
@@ -838,20 +539,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
-    },
-    {
-      "id": "ErieReader-2026-12-11-rudolph-the-red-nosed-reindeer",
-      "name": "Rudolph the Red-Nosed Reindeer",
-      "date": "2026-12-11",
-      "time": "7:30 PM",
-      "venue": "Erie, PA",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:12.708Z"
     },
     {
       "id": "ErieReader-2026-12-11-north-east-choral-club-christmas-concert",
@@ -864,7 +552,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:15.158Z"
+    },
+    {
+      "id": "ErieReader-2026-12-11-rudolph-the-red-nosed-reindeer",
+      "name": "Rudolph the Red-Nosed Reindeer",
+      "date": "2026-12-11",
+      "time": "7:30 PM",
+      "venue": "Erie, PA",
+      "category": "Theater",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:15.158Z"
     },
     {
       "id": "ErieReader-2026-12-11-have-yourself-a-hammy-little-christmas",
@@ -877,7 +578,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:15.158Z"
     },
     {
       "id": "ErieReader-2026-12-11-a-very-emo-christmas",
@@ -890,7 +591,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:15.158Z"
     },
     {
       "id": "ErieReader-2026-12-11-presque-isle-lights",
@@ -903,7 +604,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:17.093Z"
+      "lastScraped": "2026-12-08T00:26:12.706Z"
     },
     {
       "id": "ErieReader-2026-12-12-trail-of-trees-with-santa-at-juniper-vil",
@@ -916,7 +617,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.585Z"
+      "lastScraped": "2026-12-08T00:26:17.586Z"
     },
     {
       "id": "ErieReader-2026-12-12-forest-bathing",
@@ -929,20 +630,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-yahn-planetarium-children-s-show",
-      "name": "Yahn Planetarium: Children's show",
-      "date": "2026-12-12",
-      "time": "10:00 AM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-book-signing-with-ken-windsor",
@@ -955,7 +643,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.330Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-second-saturday-artful-ornaments",
@@ -968,7 +656,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.330Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-family-fun-day-at-werner-books-wrapping-",
@@ -981,7 +669,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.330Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-yahn-planetarium-children-s-show",
+      "name": "Yahn Planetarium: Children's show",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-together-for-the-holidays-family-storyti",
@@ -994,7 +695,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.330Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-textural-printmaking-collagraph-",
@@ -1007,7 +708,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.330Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-1020-s-annual-holiday-bazaar-2-day-marke",
@@ -1020,7 +721,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.330Z"
+      "lastScraped": "2026-12-08T00:26:15.160Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-playtime-holiday-sing-along",
+      "name": "PLAYtime Holiday Sing-Along",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "venue": "Erie, PA",
+      "category": "Theater",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:15.160Z"
     },
     {
       "id": "ErieReader-2026-12-12-yahn-planetarium-show-mystery-of-the-chr",
@@ -1033,33 +747,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.584Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-chat-n-chill-all-ages",
-      "name": "Chat n' Chill: All Ages",
-      "date": "2026-12-12",
-      "time": "12:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:21.585Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-highland-cow-experience",
-      "name": "Highland Cow Experience",
-      "date": "2026-12-12",
-      "time": "12:00 PM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:21.585Z"
+      "lastScraped": "2026-12-08T00:26:17.586Z"
     },
     {
       "id": "ErieReader-2026-12-12-book-signing-with-chuck-pora",
@@ -1072,7 +760,33 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.585Z"
+      "lastScraped": "2026-12-08T00:26:17.586Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-highland-cow-experience",
+      "name": "Highland Cow Experience",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:17.586Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-chat-n-chill-all-ages",
+      "name": "Chat n' Chill: All Ages",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:17.586Z"
     },
     {
       "id": "ErieReader-2026-12-12-live-models-mix-n-mingle-event-at-chico-",
@@ -1085,7 +799,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.585Z"
+      "lastScraped": "2026-12-08T00:26:17.586Z"
     },
     {
       "id": "ErieReader-2026-12-12-kimekomi-japanese-fabric-art",
@@ -1098,7 +812,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.586Z"
+      "lastScraped": "2026-12-08T00:26:17.587Z"
     },
     {
       "id": "ErieReader-2026-12-12-roland-sticker-printer-certification",
@@ -1111,7 +825,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.586Z"
+      "lastScraped": "2026-12-08T00:26:17.587Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-clay-gingerbread-houses",
+      "name": "Clay Gingerbread Houses",
+      "date": "2026-12-12",
+      "time": "3:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:17.587Z"
     },
     {
       "id": "ErieReader-2026-12-12-monastery-tour",
@@ -1124,20 +851,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.586Z"
+      "lastScraped": "2026-12-08T00:26:17.587Z"
     },
     {
       "id": "ErieReader-2026-12-12-boozy-book-fair",
       "name": "Boozy Book Fair",
       "date": "2026-12-12",
       "time": "5:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
+      "venue": "FairFood & Drink12/12/2026 at 5 PMErie Brewing Co.",
+      "category": "Festival",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.586Z"
+      "lastScraped": "2026-12-08T00:26:17.587Z"
     },
     {
       "id": "ErieReader-2026-12-12-36th-annual-christmas-memories-",
@@ -1150,33 +877,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.587Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-live-music-at-bigbar",
-      "name": "Live Music at BIGBAR",
-      "date": "2026-12-12",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:21.587Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-line-dancing-with-liv-the-monk",
-      "name": "Line Dancing With Liv @ The Monk",
-      "date": "2026-12-12",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:23.838Z"
+      "lastScraped": "2026-12-08T00:26:17.587Z"
     },
     {
       "id": "ErieReader-2026-12-12-erie-otters-home-game",
@@ -1189,7 +890,33 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.838Z"
+      "lastScraped": "2026-12-08T00:26:20.056Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-line-dancing-with-liv-the-monk",
+      "name": "Line Dancing With Liv @ The Monk",
+      "date": "2026-12-12",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:20.056Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-live-music-at-bigbar",
+      "name": "Live Music at BIGBAR",
+      "date": "2026-12-12",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:20.056Z"
     },
     {
       "id": "ErieReader-2026-12-12-2026-barber-christmas-ball-vision-of-a-c",
@@ -1202,20 +929,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:10.297Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-live-music-at-altered-state-distillery",
-      "name": "Live Music at Altered State Distillery",
-      "date": "2026-12-12",
-      "time": "7:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:23.839Z"
+      "lastScraped": "2026-12-08T00:26:07.763Z"
     },
     {
       "id": "ErieReader-2026-12-12-actor-comedian-rondell-sheridan-at-kella",
@@ -1228,7 +942,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.839Z"
+      "lastScraped": "2026-12-08T00:26:20.056Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-live-music-at-altered-state-distillery",
+      "name": "Live Music at Altered State Distillery",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:20.057Z"
     },
     {
       "id": "ErieReader-2026-12-12-nightmare-before-christmas-holiday-drag-",
@@ -1241,7 +968,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.839Z"
+      "lastScraped": "2026-12-08T00:26:20.057Z"
     },
     {
       "id": "ErieReader-2026-12-12-erie-s-nutcracker-saturday-performance",
@@ -1254,20 +981,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.839Z"
-    },
-    {
-      "id": "ErieReader-2026-12-12-have-yourself-a-hammy-little-christmas",
-      "name": "Have Yourself a Hammy Little Christmas",
-      "date": "2026-12-12",
-      "time": "7:30 PM",
-      "venue": "ChristmasPerforming Arts12/12/2026 at 7:30 PMPACA",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:23.839Z"
+      "lastScraped": "2026-12-08T00:26:20.057Z"
     },
     {
       "id": "ErieReader-2026-12-12-rudolph-the-red-nosed-reindeer",
@@ -1280,7 +994,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.839Z"
+      "lastScraped": "2026-12-08T00:26:20.057Z"
+    },
+    {
+      "id": "ErieReader-2026-12-12-have-yourself-a-hammy-little-christmas",
+      "name": "Have Yourself a Hammy Little Christmas",
+      "date": "2026-12-12",
+      "time": "7:30 PM",
+      "venue": "ChristmasPerforming Arts12/12/2026 at 7:30 PMPACA",
+      "category": "Theater",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:20.057Z"
     },
     {
       "id": "ErieReader-2026-12-12-brat-dj-night-ft-dj-topaz-and-fatal-plus",
@@ -1293,7 +1020,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.840Z"
+      "lastScraped": "2026-12-08T00:26:20.057Z"
     },
     {
       "id": "ErieReader-2026-12-12-santa-s-castle",
@@ -1306,7 +1033,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:15.158Z"
     },
     {
       "id": "ErieReader-2026-12-12-working-with-windows-part-1",
@@ -1319,7 +1046,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:19.329Z"
+      "lastScraped": "2026-12-08T00:26:15.159Z"
     },
     {
       "id": "ErieReader-2026-12-12-presque-isle-lights",
@@ -1332,7 +1059,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:21.585Z"
+      "lastScraped": "2026-12-08T00:26:17.586Z"
     },
     {
       "id": "ErieReader-2026-12-13-gem-city-flea-market",
@@ -1345,7 +1072,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.842Z"
+      "lastScraped": "2026-12-08T00:26:22.493Z"
+    },
+    {
+      "id": "ErieReader-2026-12-13-gnomes-for-the-holidays",
+      "name": "Gnomes For The Holidays",
+      "date": "2026-12-13",
+      "time": "1:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:22.493Z"
     },
     {
       "id": "ErieReader-2026-12-13-sunday-indoor-live-music",
@@ -1358,7 +1098,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.096Z"
+      "lastScraped": "2026-12-08T00:26:22.493Z"
     },
     {
       "id": "ErieReader-2026-12-13-live-music-at-altered-state-distillery",
@@ -1371,7 +1111,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.841Z"
+      "lastScraped": "2026-12-08T00:26:20.060Z"
+    },
+    {
+      "id": "ErieReader-2026-12-13-try-it-beginner-wheel-throwing",
+      "name": "Try It! Beginner Wheel Throwing",
+      "date": "2026-12-13",
+      "time": "11:00 AM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:20.060Z"
     },
     {
       "id": "ErieReader-2026-12-13-highland-cow-experience",
@@ -1384,7 +1137,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.096Z"
+      "lastScraped": "2026-12-08T00:26:22.493Z"
     },
     {
       "id": "ErieReader-2026-12-13-mix-n-mingle-event-at-chico-s",
@@ -1397,33 +1150,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.096Z"
-    },
-    {
-      "id": "ErieReader-2026-12-13-second-sunday",
-      "name": "Second Sunday",
-      "date": "2026-12-13",
-      "time": "2:00 PM",
-      "venue": "Erie Art Museum",
-      "category": "Arts",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:26.096Z"
-    },
-    {
-      "id": "ErieReader-2026-12-13-erie-s-nutcracker-sunday-performance",
-      "name": "Erie's Nutcracker - Sunday Performance",
-      "date": "2026-12-13",
-      "time": "2:00 PM",
-      "venue": "Warner Theatre",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:26.096Z"
+      "lastScraped": "2026-12-08T00:26:22.493Z"
     },
     {
       "id": "ErieReader-2026-12-13-presque-isle-ringers-holiday-cheer-handb",
@@ -1436,7 +1163,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:22.493Z"
+    },
+    {
+      "id": "ErieReader-2026-12-13-erie-s-nutcracker-sunday-performance",
+      "name": "Erie's Nutcracker - Sunday Performance",
+      "date": "2026-12-13",
+      "time": "2:00 PM",
+      "venue": "Warner Theatre",
+      "category": "Theater",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:22.494Z"
     },
     {
       "id": "ErieReader-2026-12-13-north-east-choral-club-christmas-concert",
@@ -1449,7 +1189,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:22.494Z"
+    },
+    {
+      "id": "ErieReader-2026-12-13-second-sunday",
+      "name": "Second Sunday",
+      "date": "2026-12-13",
+      "time": "2:00 PM",
+      "venue": "Erie Art Museum",
+      "category": "Arts",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:22.494Z"
     },
     {
       "id": "ErieReader-2026-12-13-rudolph-the-red-nosed-reindeer",
@@ -1462,7 +1215,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:22.494Z"
     },
     {
       "id": "ErieReader-2026-12-13-36th-annual-christmas-memories-",
@@ -1475,7 +1228,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:22.494Z"
     },
     {
       "id": "ErieReader-2026-12-13-the-holiday-princess-ball",
@@ -1488,7 +1241,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:22.494Z"
     },
     {
       "id": "ErieReader-2026-12-13-erie-otters-home-game",
@@ -1501,7 +1254,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:22.494Z"
     },
     {
       "id": "ErieReader-2026-12-13-jam-sessions-at-voodoo",
@@ -1514,7 +1267,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.097Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-13-asbury-woods-winter-wonderland",
@@ -1527,7 +1280,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.098Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-13-centennial-hall-presents-jordan-jensen",
@@ -1540,7 +1293,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:26.098Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-13-brunch-with-santa",
@@ -1553,7 +1306,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.841Z"
+      "lastScraped": "2026-12-08T00:26:20.059Z"
     },
     {
       "id": "ErieReader-2026-12-13-santa-s-castle",
@@ -1566,7 +1319,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.841Z"
+      "lastScraped": "2026-12-08T00:26:20.059Z"
     },
     {
       "id": "ErieReader-2026-12-13-bricks-and-booze-an-adult-lego-building-",
@@ -1579,7 +1332,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-13-presque-isle-lights",
@@ -1592,7 +1345,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:23.842Z"
+      "lastScraped": "2026-12-08T00:26:22.493Z"
     },
     {
       "id": "ErieReader-2026-12-14-mercyhurst-university-sustainability-boo",
@@ -1605,7 +1358,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-14-intro-to-risograph",
@@ -1618,7 +1371,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "FlagshipCity-2026-12-14-dj-music-night",
@@ -1630,7 +1383,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/dj-music-night-dec-14",
       "description": "Come to the Food Hall each Monday evening for a DJ set by DJ Baby Luther playing all of your favorite hits from R&amp;B, soul, funk, disco, classic hip-hop, 70's, 80's, and 90's.",
-      "lastScraped": "2026-12-06T19:08:39.883Z",
+      "lastScraped": "2026-12-08T00:25:35.144Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ce9e12b3ce74d31a6b175/1796008452388/DJ+MUSIC.png?format=1500w"
     },
     {
@@ -1644,7 +1397,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-14-intro-to-word-part-2",
@@ -1657,7 +1410,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-15-pok-mon-club",
@@ -1670,7 +1423,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "ErieReader-2026-12-15-winter-pop-out-cards",
@@ -1683,7 +1436,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.330Z"
+      "lastScraped": "2026-12-08T00:26:24.938Z"
     },
     {
       "id": "FlagshipCity-2026-12-15-karaoke-the-food-hall",
@@ -1695,7 +1448,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/karaoke-at-the-food-hall-dec-15",
       "description": "Join us for karaoke night at the Food Hall with Preach Freedom. Enjoy Happy Hour at IPPA, great food, and a high-energy night of music and fun in Downtown Erie.",
-      "lastScraped": "2026-12-06T19:08:39.884Z",
+      "lastScraped": "2026-12-08T00:25:35.144Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ce906c9d7ab41d89eea82/1796008223999/KARAOKE+%281%29.png?format=1500w"
     },
     {
@@ -1708,7 +1461,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/jingle-mingle",
       "description": "Our holiday party is back, and you're invited!  Jingle &amp; Mingle, presented by Erie News Now, is a whole evening of holiday cheer at the Food Hall.",
-      "lastScraped": "2026-12-06T19:08:39.884Z",
+      "lastScraped": "2026-12-08T00:25:35.144Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0cec5c842ab15eda6406d7/1796009189760/915714730_1829837748029851_300153165948410724_n.jpg?format=1500w"
     },
     {
@@ -1722,20 +1475,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.331Z"
-    },
-    {
-      "id": "ErieReader-2026-12-16-chuck-joy-presents-poetry-reading-with-g",
-      "name": "Chuck Joy Presents: Poetry Reading With George Looney",
-      "date": "2026-12-16",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:28.331Z"
+      "lastScraped": "2026-12-08T00:26:24.939Z"
     },
     {
       "id": "ErieReader-2026-12-16-art-exploratory-oil-and-chalk-pastel",
@@ -1748,7 +1488,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.331Z"
+      "lastScraped": "2026-12-08T00:26:24.941Z"
+    },
+    {
+      "id": "ErieReader-2026-12-16-chuck-joy-presents-poetry-reading-with-g",
+      "name": "Chuck Joy Presents: Poetry Reading With George Looney",
+      "date": "2026-12-16",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Theater",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:24.942Z"
     },
     {
       "id": "ErieReader-2026-12-16-jane-austen-day",
@@ -1761,7 +1514,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.331Z"
+      "lastScraped": "2026-12-08T00:26:24.939Z"
     },
     {
       "id": "ErieReader-2026-12-16-wednesday-night-trivia-with-josh-and-pat",
@@ -1774,20 +1527,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.331Z"
-    },
-    {
-      "id": "ErieReader-2026-12-17-blasco-birthday-magnets",
-      "name": "Blasco Birthday Magnets",
-      "date": "2026-12-17",
-      "time": "12:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:28.331Z"
+      "lastScraped": "2026-12-08T00:26:24.939Z"
     },
     {
       "id": "ErieReader-2026-12-17-book-page-buttons",
@@ -1800,20 +1540,33 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.332Z"
+      "lastScraped": "2026-12-08T00:26:27.417Z"
     },
     {
-      "id": "ErieReader-2026-12-17-asbury-woods-winter-wonderland",
-      "name": "Asbury Woods Winter Wonderland",
+      "id": "ErieReader-2026-12-17-blasco-birthday-magnets",
+      "name": "Blasco Birthday Magnets",
       "date": "2026-12-17",
-      "time": "5:00 PM",
+      "time": "12:00 PM",
       "venue": "Erie, PA",
       "category": "Community",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:28.333Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
+    },
+    {
+      "id": "ErieReader-2026-12-17-early-childhood-education-career-fair",
+      "name": "Early Childhood Education Career Fair",
+      "date": "2026-12-17",
+      "time": "4:30 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-17-benevolent-beers-erie-county-technical-s",
@@ -1826,7 +1579,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.619Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
+    },
+    {
+      "id": "ErieReader-2026-12-17-asbury-woods-winter-wonderland",
+      "name": "Asbury Woods Winter Wonderland",
+      "date": "2026-12-17",
+      "time": "5:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-17-comedy-open-mic",
@@ -1839,7 +1605,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.619Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-17-play-singo-the-monk",
@@ -1852,7 +1618,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.619Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-17-soul-jazz-night-with-rick-s-records-stev",
@@ -1865,7 +1631,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.619Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-17-who-s-holiday",
@@ -1878,7 +1644,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.619Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-17-rudolph-the-red-nosed-reindeer",
@@ -1891,7 +1657,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.619Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-18-stemtastic-snow-science",
@@ -1904,7 +1670,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-18-nuance-massage-meows-chair-massage",
@@ -1917,7 +1683,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-18-strange-holiday-tote-bags",
@@ -1930,7 +1696,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-18-salamander-salon",
@@ -1943,7 +1709,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-18-trec-natural-ornaments",
@@ -1956,7 +1722,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:29.840Z"
     },
     {
       "id": "ErieReader-2026-12-18-asbury-woods-winter-wonderland",
@@ -1969,20 +1735,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
-    },
-    {
-      "id": "ErieReader-2026-12-18-tandem-throw-date-night-",
-      "name": "Tandem Throw: Date Night!",
-      "date": "2026-12-18",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Community",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-live-music-at-bigbar",
@@ -1995,20 +1748,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
-      "id": "ErieReader-2026-12-18-friday-night-indoor-concerts-at-arundel",
-      "name": "Friday Night Indoor Concerts at Arundel",
+      "id": "ErieReader-2026-12-18-tandem-throw-date-night-",
+      "name": "Tandem Throw: Date Night!",
       "date": "2026-12-18",
       "time": "6:00 PM",
       "venue": "Erie, PA",
-      "category": "Music",
+      "category": "Community",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-live-music-the-featuring-m-delta-blues-w",
@@ -2021,20 +1774,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
-      "id": "ErieReader-2026-12-18-erie-otters-home-game",
-      "name": "Erie Otters Home Game",
+      "id": "ErieReader-2026-12-18-friday-night-indoor-concerts-at-arundel",
+      "name": "Friday Night Indoor Concerts at Arundel",
       "date": "2026-12-18",
-      "time": "7:00 PM",
-      "venue": "Erie Insurance Arena",
-      "category": "Sports",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-live-music-at-altered-state-distillery",
@@ -2047,7 +1800,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-comedy-magician-jonathan-burns-at-kellar",
@@ -2060,7 +1813,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
+    },
+    {
+      "id": "ErieReader-2026-12-18-erie-otters-home-game",
+      "name": "Erie Otters Home Game",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "venue": "Erie Insurance Arena",
+      "category": "Sports",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-rudolph-the-red-nosed-reindeer",
@@ -2073,7 +1839,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-who-s-holiday",
@@ -2086,7 +1852,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.841Z"
     },
     {
       "id": "ErieReader-2026-12-18-harmony-and-blessings-concert-series-814",
@@ -2099,7 +1865,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.834Z"
+      "lastScraped": "2026-12-08T00:26:29.842Z"
     },
     {
       "id": "ErieReader-2026-12-18-presque-isle-lights",
@@ -2112,33 +1878,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:30.620Z"
-    },
-    {
-      "id": "ErieReader-2026-12-19-yahn-planetarium-children-s-show",
-      "name": "Yahn Planetarium: Children's show",
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
-    },
-    {
-      "id": "ErieReader-2026-12-19-family-fun-day-at-werner-books-christmas",
-      "name": "Family Fun Day At Werner Books - Christmas Tree Themed",
-      "date": "2026-12-19",
-      "time": "10:00 AM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
+      "lastScraped": "2026-12-08T00:26:27.418Z"
     },
     {
       "id": "ErieReader-2026-12-19-book-signing-with-timothy-lyon-jr-",
@@ -2151,7 +1891,33 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
+      "lastScraped": "2026-12-08T00:26:32.264Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-yahn-planetarium-children-s-show",
+      "name": "Yahn Planetarium: Children's show",
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:32.265Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-family-fun-day-at-werner-books-christmas",
+      "name": "Family Fun Day At Werner Books - Christmas Tree Themed",
+      "date": "2026-12-19",
+      "time": "10:00 AM",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-tamarack-wildlife-presents-wings-scales-",
@@ -2164,7 +1930,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-yahn-planetarium-show-mystery-of-the-chr",
@@ -2177,7 +1943,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-highland-cow-experience",
@@ -2190,7 +1956,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-teen-winter-party",
@@ -2203,7 +1969,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-rudolph-the-red-nosed-reindeer",
@@ -2216,20 +1982,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
-      "id": "ErieReader-2026-12-19-36th-annual-christmas-memories-",
-      "name": "36th Annual \"Christmas Memories\"",
+      "id": "ErieReader-2026-12-19-sip-spin",
+      "name": "Sip & Spin",
       "date": "2026-12-19",
-      "time": "5:30 PM",
-      "venue": "rts12/19/2026 at 5:30 PMThe Station Dinner Theatre",
-      "category": "Theater",
+      "time": "3:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-asbury-woods-winter-wonderland",
@@ -2242,20 +2008,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
-      "id": "ErieReader-2026-12-19-dj-dreadz-80s-night-the-monk",
-      "name": "DJ Dreadz '80s Night @ The Monk",
+      "id": "ErieReader-2026-12-19-36th-annual-christmas-memories-",
+      "name": "36th Annual \"Christmas Memories\"",
       "date": "2026-12-19",
-      "time": "6:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
+      "time": "5:30 PM",
+      "venue": "rts12/19/2026 at 5:30 PMThe Station Dinner Theatre",
+      "category": "Theater",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-19-erie-otters-home-game",
@@ -2268,7 +2034,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-dj-dreadz-80s-night-the-monk",
+      "name": "DJ Dreadz '80s Night @ The Monk",
+      "date": "2026-12-19",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:34.744Z"
     },
     {
       "id": "ErieReader-2026-12-19-live-music-at-bigbar",
@@ -2281,20 +2060,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.090Z"
-    },
-    {
-      "id": "ErieReader-2026-12-19-live-music-at-altered-state-distillery",
-      "name": "Live Music at Altered State Distillery",
-      "date": "2026-12-19",
-      "time": "7:00 PM",
-      "venue": "Erie, PA",
-      "category": "Music",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:35.090Z"
+      "lastScraped": "2026-12-08T00:26:34.744Z"
     },
     {
       "id": "ErieReader-2026-12-19-a-charlie-brown-christmas-jazz-concert-f",
@@ -2307,7 +2073,46 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.090Z"
+      "lastScraped": "2026-12-08T00:26:34.744Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-live-music-at-mound-grove-golf-course",
+      "name": "Live Music At Mound Grove Golf Course",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "venue": "Live Music At Mound Grove Golf CourseMusic12/19/2026 from 7 PM to 10 PMTHE BLUES",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:34.744Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-christmas-music-free",
+      "name": "Christmas Music Free",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "venue": "Erie, PA",
+      "category": "Festival",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:34.744Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-live-music-at-altered-state-distillery",
+      "name": "Live Music at Altered State Distillery",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:34.744Z"
     },
     {
       "id": "ErieReader-2026-12-19-comedy-magician-jonathan-burns-at-kellar",
@@ -2320,7 +2125,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.090Z"
+      "lastScraped": "2026-12-08T00:26:34.745Z"
+    },
+    {
+      "id": "ErieReader-2026-12-19-blues-beaters-big-band",
+      "name": "Blues Beaters Big Band",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "venue": "Blues Beaters Big BandMusic12/19/2026 from 7 PM to 10 PMThe Blues Beaters Big Ba",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:34.745Z"
     },
     {
       "id": "ErieReader-2026-12-19-who-s-holiday",
@@ -2333,7 +2151,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.090Z"
+      "lastScraped": "2026-12-08T00:26:34.745Z"
     },
     {
       "id": "ErieReader-2026-12-19-drinks-with-the-grinch",
@@ -2346,7 +2164,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
+      "lastScraped": "2026-12-08T00:26:29.842Z"
     },
     {
       "id": "ErieReader-2026-12-19-rockin-blue-christmas-jam-ft-logan-b-dir",
@@ -2359,7 +2177,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:34.745Z"
     },
     {
       "id": "ErieReader-2026-12-19-working-with-windows-part-2",
@@ -2372,20 +2190,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:32.835Z"
-    },
-    {
-      "id": "ErieReader-2026-12-19-hollydays",
-      "name": "Hollydays",
-      "date": "2026-12-19",
-      "time": "TBD",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:29.842Z"
     },
     {
       "id": "ErieReader-2026-12-19-presque-isle-lights",
@@ -2398,20 +2203,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:35.089Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
-      "id": "ErieReader-2026-12-20-sunday-indoor-live-music",
-      "name": "Sunday Indoor Live Music",
-      "date": "2026-12-20",
-      "time": "1:00 PM",
+      "id": "ErieReader-2026-12-19-hollydays",
+      "name": "Hollydays",
+      "date": "2026-12-19",
+      "time": "TBD",
       "venue": "Erie, PA",
-      "category": "Music",
+      "category": "Family",
       "source": "ErieReader",
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:32.265Z"
     },
     {
       "id": "ErieReader-2026-12-20-drinks-with-the-grinch",
@@ -2424,7 +2229,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:37.197Z"
+    },
+    {
+      "id": "ErieReader-2026-12-20-sunday-indoor-live-music",
+      "name": "Sunday Indoor Live Music",
+      "date": "2026-12-20",
+      "time": "1:00 PM",
+      "venue": "Erie, PA",
+      "category": "Music",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:37.197Z"
     },
     {
       "id": "ErieReader-2026-12-20-live-music-at-altered-state-distillery",
@@ -2437,7 +2255,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:34.745Z"
+    },
+    {
+      "id": "ErieReader-2026-12-20-try-it-beginner-wheel-throwing",
+      "name": "Try It! Beginner Wheel Throwing",
+      "date": "2026-12-20",
+      "time": "12:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:34.745Z"
     },
     {
       "id": "ErieReader-2026-12-20-highland-cow-experience",
@@ -2450,20 +2281,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
-    },
-    {
-      "id": "ErieReader-2026-12-20-who-s-holiday",
-      "name": "Who's Holiday",
-      "date": "2026-12-20",
-      "time": "2:00 PM",
-      "venue": "Who's HolidayPerforming Arts12/20/2026 at 2 PMPACA",
-      "category": "Theater",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:37.197Z"
     },
     {
       "id": "ErieReader-2026-12-20-rudolph-the-red-nosed-reindeer",
@@ -2476,7 +2294,20 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.317Z"
+      "lastScraped": "2026-12-08T00:26:37.197Z"
+    },
+    {
+      "id": "ErieReader-2026-12-20-who-s-holiday",
+      "name": "Who's Holiday",
+      "date": "2026-12-20",
+      "time": "2:00 PM",
+      "venue": "Who's HolidayPerforming Arts12/20/2026 at 2 PMPACA",
+      "category": "Theater",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:37.197Z"
     },
     {
       "id": "ErieReader-2026-12-20-hollydays",
@@ -2489,7 +2320,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.317Z"
+      "lastScraped": "2026-12-08T00:26:37.197Z"
     },
     {
       "id": "ErieReader-2026-12-20-36th-annual-christmas-memories-",
@@ -2502,7 +2333,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.317Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "ErieReader-2026-12-20-asbury-woods-winter-wonderland",
@@ -2515,7 +2346,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.317Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "ErieReader-2026-12-20-brunch-with-santa",
@@ -2528,7 +2359,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:34.745Z"
     },
     {
       "id": "ErieReader-2026-12-20-presque-isle-lights",
@@ -2541,7 +2372,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.316Z"
+      "lastScraped": "2026-12-08T00:26:34.745Z"
     },
     {
       "id": "ErieReader-2026-12-21-stamp-carving",
@@ -2554,7 +2385,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.317Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "ErieReader-2026-12-21-sunny-solstice-k-2-story-party",
@@ -2567,7 +2398,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:37.317Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "ErieReader-2026-12-21-pi-after-dark-pine-tree-trail",
@@ -2580,7 +2411,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.543Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "ErieReader-2026-12-21-teen-diy-gifts",
@@ -2593,7 +2424,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.543Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "FlagshipCity-2026-12-21-dj-music-night",
@@ -2605,7 +2436,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/dj-music-night-dec-21",
       "description": "Come to the Food Hall each Monday evening for a DJ set by DJ Baby Luther playing all of your favorite hits from R&amp;B, soul, funk, disco, classic hip-hop, 70's, 80's, and 90's.",
-      "lastScraped": "2026-12-06T19:08:39.884Z",
+      "lastScraped": "2026-12-08T00:25:35.144Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0cea08a097e048d516b827/1796008480725/DJ+MUSIC.png?format=1500w"
     },
     {
@@ -2619,7 +2450,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "ErieReader-2026-12-22-christmas-at-the-warner",
@@ -2632,7 +2463,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:37.198Z"
     },
     {
       "id": "FlagshipCity-2026-12-22-karaoke-the-food-hall",
@@ -2644,7 +2475,7 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/karaoke-at-the-food-hall-dec-22",
       "description": "Join us for karaoke night at the Food Hall with Preach Freedom. Enjoy Happy Hour at IPPA, great food, and a high-energy night of music and fun in Downtown Erie.",
-      "lastScraped": "2026-12-06T19:08:39.884Z",
+      "lastScraped": "2026-12-08T00:25:35.144Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ce93364672f3170078f3d/1796008287596/KARAOKE+%281%29.png?format=1500w"
     },
     {
@@ -2658,7 +2489,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-23-christmas-at-the-warner",
@@ -2671,7 +2502,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-23-trivia-night-at-luminary",
@@ -2684,7 +2515,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-23-wednesday-night-trivia-with-josh-and-pat",
@@ -2697,7 +2528,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-24-play-singo-the-monk",
@@ -2710,7 +2541,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-24-christmas-eve-services",
@@ -2723,7 +2554,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-25-friday-night-indoor-concerts-at-arundel",
@@ -2736,7 +2567,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-25-presque-isle-lights",
@@ -2749,7 +2580,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:39.544Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-26-family-fun-day-at-werner-books-pajamas-t",
@@ -2762,7 +2593,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.757Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-26-hollydays",
@@ -2775,7 +2606,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.757Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-26-asbury-woods-winter-wonderland",
@@ -2788,7 +2619,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.757Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-26-live-music-at-bigbar",
@@ -2801,7 +2632,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:39.632Z"
     },
     {
       "id": "ErieReader-2026-12-26-live-music-the-monk-featuring-jack-steve",
@@ -2814,7 +2645,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.155Z"
     },
     {
       "id": "ErieReader-2026-12-26-jerry-phishmas-eric-brewer-friends-dead-",
@@ -2827,7 +2658,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.155Z"
     },
     {
       "id": "ErieReader-2026-12-26-presque-isle-lights",
@@ -2840,7 +2671,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.757Z"
+      "lastScraped": "2026-12-08T00:26:39.631Z"
     },
     {
       "id": "ErieReader-2026-12-27-sunday-indoor-live-music",
@@ -2853,7 +2684,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.155Z"
     },
     {
       "id": "ErieReader-2026-12-27-hollydays",
@@ -2866,7 +2697,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.155Z"
     },
     {
       "id": "ErieReader-2026-12-27-asbury-woods-winter-wonderland",
@@ -2879,7 +2710,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.155Z"
     },
     {
       "id": "ErieReader-2026-12-27-presque-isle-lights",
@@ -2892,7 +2723,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.155Z"
     },
     {
       "id": "ErieReader-2026-12-28-asbury-woods-winter-wonderland",
@@ -2905,7 +2736,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.156Z"
     },
     {
       "id": "ErieReader-2026-12-28-intro-to-papermaking",
@@ -2918,7 +2749,7 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.156Z"
     },
     {
       "id": "FlagshipCity-2026-12-28-dj-music-night",
@@ -2930,8 +2761,34 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/dj-music-night-dec-28",
       "description": "Come to the Food Hall each Monday evening for a DJ set by DJ Baby Luther playing all of your favorite hits from R&amp;B, soul, funk, disco, classic hip-hop, 70's, 80's, and 90's.",
-      "lastScraped": "2026-12-06T19:08:39.884Z",
+      "lastScraped": "2026-12-08T00:25:35.145Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0cea23842ab15eda63dbaa/1796008508995/DJ+MUSIC.png?format=1500w"
+    },
+    {
+      "id": "ErieReader-2026-12-29-new-year-crowns",
+      "name": "New Year Crowns",
+      "date": "2026-12-29",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:42.156Z"
+    },
+    {
+      "id": "ErieReader-2026-12-29-board-game-night-for-grown-ups-",
+      "name": "Board Game Night For Grown-ups!",
+      "date": "2026-12-29",
+      "time": "6:00 PM",
+      "venue": "Erie, PA",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:42.156Z"
     },
     {
       "id": "FlagshipCity-2026-12-29-karaoke-the-food-hall",
@@ -2943,21 +2800,8 @@
       "source": "FlagshipCity",
       "url": "https://www.flagshipcitydistrict.com/events/karaoke-at-the-food-hall-dec-29",
       "description": "Join us for karaoke night at the Food Hall with Preach Freedom. Enjoy Happy Hour at IPPA, great food, and a high-energy night of music and fun in Downtown Erie.",
-      "lastScraped": "2026-12-06T19:08:39.884Z",
+      "lastScraped": "2026-12-08T00:25:35.145Z",
       "image": "http://static1.squarespace.com/static/64890c08b14f8044b088a7db/64ab35a396ba7270aff6233a/6b0ce963a027ef7b816b0a5f/1796008337360/KARAOKE+%281%29.png?format=1500w"
-    },
-    {
-      "id": "ErieReader-2026-12-29-gingerbread-jamboree-day-camp",
-      "name": "Gingerbread Jamboree Day Camp",
-      "date": "2026-12-29",
-      "time": "9:00 AM",
-      "venue": "Erie, PA",
-      "category": "Family",
-      "source": "ErieReader",
-      "url": "",
-      "image": "",
-      "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
     },
     {
       "id": "ErieReader-2026-12-29-arctic-adventures-day-camp",
@@ -2970,7 +2814,46 @@
       "url": "",
       "image": "",
       "description": "",
-      "lastScraped": "2026-12-06T19:09:41.758Z"
+      "lastScraped": "2026-12-08T00:26:42.156Z"
+    },
+    {
+      "id": "ErieReader-2026-12-29-gingerbread-jamboree-day-camp",
+      "name": "Gingerbread Jamboree Day Camp",
+      "date": "2026-12-29",
+      "time": "9:00 AM",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:42.156Z"
+    },
+    {
+      "id": "ErieReader-2026-12-29-asbury-woods-winter-wonderland",
+      "name": "Asbury Woods Winter Wonderland",
+      "date": "2026-12-29",
+      "time": "TBD",
+      "venue": "Erie, PA",
+      "category": "Family",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:42.156Z"
+    },
+    {
+      "id": "ErieReader-2026-12-30-morning-with-a-naturalist-the-owls-of-pr",
+      "name": "Morning with a Naturalist: The Owls of Presque Isle",
+      "date": "2026-12-30",
+      "time": "10:00 AM",
+      "venue": "om 10 AM to 11:30 AMTom Ridge Environmental Center",
+      "category": "Community",
+      "source": "ErieReader",
+      "url": "",
+      "image": "",
+      "description": "",
+      "lastScraped": "2026-12-08T00:26:42.156Z"
     }
   ]
 }
